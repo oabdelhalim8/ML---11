@@ -1,1 +1,1 @@
-ML project () (FashionMNIST)
+ML project (CNN) (FashionMNIST)
