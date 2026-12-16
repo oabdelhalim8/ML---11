@@ -1,1 +1,1 @@
-ML project (CNN) (FashionMNIST - ImageNet - Flowers102)
+ML project (CNN) (FashionMNIST - ImageNet - Flowers102 - MNIST)
